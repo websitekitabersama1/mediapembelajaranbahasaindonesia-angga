@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Pembelajaran - Bahasa Indonesia Kelas 5 SD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <div class="loader-percentage">0%</div>
+            <div class="loader-text">MEMUAT AUDIO PEMBELAJARAN...</div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">SD Kelas 5</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Beranda</a></li>
+                <li><a href="materi.html" class="nav-link">Materi Bahasa Indonesia</a></li>
+                <li><a href="video-pembelajaran.html" class="nav-link">Video Pembelajaran</a></li>
+                <li><a href="video-refleksi.html" class="nav-link">Video Refleksi</a></li>
+                <li><a href="audio-pembelajaran.html" class="nav-link active">Audio Pembelajaran</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="page-header" style="background: linear-gradient(180deg, var(--bg) 0%, #0d0d0d 100%); padding: 140px 0 70px; text-align: center; position: relative; overflow: hidden;">
+        <div style="position: absolute; inset: 0; background: radial-gradient(circle at 50% 30%, rgba(212,175,55,0.06) 0%, transparent 60%);"></div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <span class="section-tag" style="margin-bottom: 16px;">PEMBELAJARAN AUDIO</span>
+            <h1 class="section-title" style="font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; margin-bottom: 8px;">Audio Pembelajaran</h1>
+            <h2 class="section-subtitle" style="font-size: 1rem; font-weight: 400; color: var(--text-muted); max-width: 500px; margin: 8px auto 0;">Bahasa Indonesia Kelas 5 SD</h2>
+            <p style="color: var(--text-dim); font-size: 13px; margin-top: 24px;">Dengarkan materi pembelajaran Bahasa Indonesia dengan lebih mudah melalui audio edukatif.</p>
+        </div>
+    </div>
+
+    <section class="section video-section" id="audio">
+        <div class="container" style="max-width: 900px;">
+
+            <div class="section-header reveal">
+                <span class="section-tag">PLAYER AUDIO</span>
+                <h2 class="section-title">1 Audio Pembelajaran</h2>
+                <p class="section-desc">Pilih materi yang ingin kamu dengarkan dan pelajari kapan saja.</p>
+            </div>
+
+            <div class="audio-card reveal" style="background: var(--card); border-radius: 20px; padding: 24px; border: 1px solid var(--glass-border); box-shadow: var(--shadow-card); margin-bottom: 24px;">
+                <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;">
+                    <div style="width: 48px; height: 48px; background: rgba(212,175,55,0.12); border: 1px solid rgba(212,175,55,0.25); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 17px; font-weight: 700; margin-bottom: 4px;">Mengenal Tanda Baca</h3>
+                        <p style="font-size: 13px; color: var(--text-muted);">Audio pembelajaran yang menjelaskan fungsi dan penggunaan tanda baca dalam Bahasa Indonesia.</p>
+                    </div>
+                </div>
+
+                <div class="audio-player-wrapper" style="background: linear-gradient(135deg, rgba(212,175,55,0.08), rgba(212,175,55,0.02)); border-radius: 16px; padding: 20px; border: 1px solid rgba(212,175,55,0.2);">
+                    <audio id="audioPlayer" controls style="width: 100%; border-radius: 8px;">
+                        <source src="d:\PREMIUM WEBSITE\LAGU MENGENAL TANDA BACA.mp3" type="audio/mpeg">
+                        Browser Anda tidak mendukung tag audio HTML5.
+                    </audio>
+                    <div id="audioError" style="display: none; text-align: center; padding: 30px 20px; color: var(--text-muted);">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-bottom: 12px; opacity: 0.5;"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                        <p style="font-size: 14px;">Pastikan file <strong>LAGU MENGENAL TANDA BACA.mp3</strong> berada satu folder dengan <strong>audio-pembelajaran.html</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box reveal" style="margin-top: 24px; background: linear-gradient(135deg, rgba(212,175,55,0.08), rgba(212,175,55,0.02)); border: 1px solid rgba(212,175,55,0.25); border-radius: 16px; padding: 20px 24px; display: flex; align-items: flex-start; gap: 14px;">
+                <div style="font-size: 24px; flex-shrink: 0;">💡</div>
+                <p style="font-size: 15px; color: var(--text-muted); line-height: 1.7; margin: 0;"><strong style="color: var(--gold);">Tahukah Kamu?</strong> — Tanda baca membantu pembaca memahami maksud dan makna kalimat dengan lebih jelas.</p>
+            </div>
+
+            <div class="materi-ringkasan reveal" style="margin-top: 24px; background: var(--card); border-radius: 20px; padding: 28px 32px; border: 1px solid var(--glass-border);">
+                <h3 style="font-size: 1.2rem; font-weight: 700; color: var(--gold); margin-bottom: 16px; display: flex; align-items: center; gap: 10px;">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    Materi dalam Audio
+                </h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px;">
+                    <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); border-radius: 14px; padding: 18px; text-align: center;">
+                        <div style="font-size: 28px; margin-bottom: 8px;">📖</div>
+                        <strong style="color: var(--text); display: block; margin-bottom: 4px; font-size: 14px;">Pengertian Tanda Baca</strong>
+                        <span style="font-size: 12px; color: var(--text-muted);">Apa itu tanda baca</span>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); border-radius: 14px; padding: 18px; text-align: center;">
+                        <div style="font-size: 28px; margin-bottom: 8px;">•</div>
+                        <strong style="color: var(--text); display: block; margin-bottom: 4px; font-size: 14px;">Tanda Titik & Koma</strong>
+                        <span style="font-size: 12px; color: var(--text-muted);">Fungsi dan penggunaan</span>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); border-radius: 14px; padding: 18px; text-align: center;">
+                        <div style="font-size: 28px; margin-bottom: 8px;">?</div>
+                        <strong style="color: var(--text); display: block; margin-bottom: 4px; font-size: 14px;">Tanda Tanya & Seru</strong>
+                        <span style="font-size: 12px; color: var(--text-muted);">Penanda kalimat tanya dan seru</span>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); border-radius: 14px; padding: 18px; text-align: center;">
+                        <div style="font-size: 28px; margin-bottom: 8px;">" "</div>
+                        <strong style="color: var(--text); display: block; margin-bottom: 4px; font-size: 14px;">Tanda Petik</strong>
+                        <span style="font-size: 12px; color: var(--text-muted);">Penggunaan dalam kalimat</span>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 40px; text-align: center;">
+                <a href="index.html" class="btn btn-secondary" style="display: inline-flex;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                    Kembali ke Beranda
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-simple">
+                <h3 class="footer-simple-title">Media Pembelajaran Bahasa Indonesia<br>Kelas 5 SD</h3>
+                <p class="footer-simple-wali">Wali Kelas: <span>Marcellinus Rangga N</span></p>
+                <p class="footer-simple-copy">&copy; 2026 All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="script-profil.js"></script>
+    <script>
+        (function() {
+            'use strict';
+
+            const audio = document.getElementById('audioPlayer');
+            const audioError = document.getElementById('audioError');
+
+            function checkAudio() {
+                if (audio) {
+                    audio.addEventListener('error', function() {
+                        audio.style.display = 'none';
+                        audioError.style.display = 'block';
+                    });
+
+                    audio.addEventListener('loadeddata', function() {
+                        audioError.style.display = 'none';
+                        audio.style.display = 'block';
+                    });
+                }
+            }
+
+            checkAudio();
+        })();
+    </script>
+</body>
+</html>

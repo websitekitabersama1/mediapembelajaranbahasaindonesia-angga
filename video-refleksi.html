@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Refleksi Pembelajaran - Kelas 5 SD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <div class="loader-percentage">0%</div>
+            <div class="loader-text">MEMUAT VIDEO REFLEKSI...</div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">SD Kelas 5</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Beranda</a></li>
+                <li><a href="materi.html" class="nav-link">Materi Bahasa Indonesia</a></li>
+                <li><a href="video-pembelajaran.html" class="nav-link">Video Pembelajaran</a></li>
+                <li><a href="audio-pembelajaran.html" class="nav-link">Audio Pembelajaran</a></li>
+                <li><a href="video-refleksi.html" class="nav-link active">Video Refleksi</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="page-header" style="background: linear-gradient(180deg, var(--bg) 0%, #0d0d0d 100%); padding: 140px 0 70px; text-align: center; position: relative; overflow: hidden;">
+        <div style="position: absolute; inset: 0; background: radial-gradient(circle at 50% 30%, rgba(212,175,55,0.06) 0%, transparent 60%);"></div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <span class="section-tag" style="margin-bottom: 16px;">REFLEKSI PEMBELAJARAN</span>
+            <h1 class="section-title" style="font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; margin-bottom: 8px;">Video Refleksi</h1>
+            <h2 class="section-subtitle" style="font-size: 1rem; font-weight: 400; color: var(--text-muted); max-width: 500px; margin: 8px auto 0;">Mari merefleksikan pembelajaran puisi melalui film edukatif yang inspiratif dan menyenangkan.</h2>
+            <p style="color: var(--text-dim); font-size: 13px; margin-top: 24px;">Kelas 5 SD • Bahasa Indonesia</p>
+        </div>
+    </div>
+
+    <section class="section video-section" id="refleksi">
+        <div class="container" style="max-width: 900px;">
+            <div class="section-header reveal">
+                <span class="section-tag">PLAYER VIDEO</span>
+                <h2 class="section-title">Tonton Video Refleksi Pembelajaran</h2>
+                <p class="section-desc">Video refleksi tentang pembelajaran puisi untuk membantu siswa memahami makna dan keindahan puisi.</p>
+            </div>
+
+<div class="video-player-wrapper reveal" style="background: var(--card); border-radius: 20px; padding: 16px; border: 1px solid var(--glass-border); box-shadow: var(--shadow-card);">
+                <div class="video-container">
+                    <video id="refleksiVideo" controls style="border-radius: 20px; display: block;">
+                        <source src="FILM PENDEK.mp4" type="video/mp4">
+                        Browser Anda tidak mendukung tag video HTML5.
+                    </video>
+                </div>
+                <div id="videoError" style="display: none; text-align: center; padding: 40px 20px; color: var(--text-muted);">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-bottom: 16px; opacity: 0.5;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 8px;">Video tidak ditemukan</h3>
+                    <p style="font-size: 14px;">Pastikan file <strong>FILM PENDEK.mp4</strong> berada di <strong>D:\PREMIUM WEBSITE\</strong></p>
+                    <p style="font-size: 13px; color: var(--text-dim); margin-top: 8px;">Path yang dicari: D:\PREMIUM WEBSITE\FILM PENDEK.mp4</p>
+                </div>
+            </div>
+            </div>
+
+            <div class="info-box reveal" style="margin-top: 32px; background: linear-gradient(135deg, rgba(212,175,55,0.1), rgba(212,175,55,0.03)); border: 1px solid rgba(212,175,55,0.3); border-radius: 20px; padding: 24px 28px; display: flex; align-items: flex-start; gap: 16px;">
+                <div style="font-size: 28px; flex-shrink: 0;">⭐</div>
+                <div>
+                    <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--gold); margin-bottom: 8px;">Kotak Motivasi</h3>
+                    <p style="font-size: 15px; color: var(--text-muted); line-height: 1.8; margin: 0;">"Puisi mengajarkan kita untuk melihat dunia dengan perasaan, imajinasi, dan keindahan bahasa. Setiap puisi memiliki pesan yang dapat mengubah cara kita memandang kehidupan."</p>
+                </div>
+            </div>
+
+            <div class="materi-ringkasan reveal" style="margin-top: 24px; background: var(--card); border-radius: 20px; padding: 28px 32px; border: 1px solid var(--glass-border);">
+                <h3 style="font-size: 1.2rem; font-weight: 700; color: var(--gold); margin-bottom: 16px; display: flex; align-items: center; gap: 10px;">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    Ringkasan Materi Refleksi
+                </h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px;">
+                    <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); border-radius: 14px; padding: 18px; text-align: center;">
+                        <div style="font-size: 28px; margin-bottom: 8px;">📖</div>
+                        <strong style="color: var(--text); display: block; margin-bottom: 4px; font-size: 14px;">Makna Puisi</strong>
+                        <span style="font-size: 12px; color: var(--text-muted);">Memahami pesan puisi</span>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); border-radius: 14px; padding: 18px; text-align: center;">
+                        <div style="font-size: 28px; margin-bottom: 8px;">🎭</div>
+                        <strong style="color: var(--text); display: block; margin-bottom: 4px; font-size: 14px;">Ekspresi Diri</strong>
+                        <span style="font-size: 12px; color: var(--text-muted);">Mengekspresikan perasaan</span>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); border-radius: 14px; padding: 18px; text-align: center;">
+                        <div style="font-size: 28px; margin-bottom: 8px;">💡</div>
+                        <strong style="color: var(--text); display: block; margin-bottom: 4px; font-size: 14px;">Keindahan Bahasa</strong>
+                        <span style="font-size: 12px; color: var(--text-muted);">Menghargai puisi</span>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); border-radius: 14px; padding: 18px; text-align: center;">
+                        <div style="font-size: 28px; margin-bottom: 8px;">🌟</div>
+                        <strong style="color: var(--text); display: block; margin-bottom: 4px; font-size: 14px;">Refleksi Diri</strong>
+                        <span style="font-size: 12px; color: var(--text-muted);">Menilai pembelajaran</span>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 40px; text-align: center;">
+                <a href="index.html" class="btn btn-secondary" style="display: inline-flex;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                    Kembali ke Beranda
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-simple">
+                <h3 class="footer-simple-title">Media Pembelajaran Bahasa Indonesia<br>Kelas 5 SD</h3>
+                <p class="footer-simple-wali">Wali Kelas: <span>Marcellinus Rangga N</span></p>
+                <p class="footer-simple-copy">&copy; 2026 All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="script-profil.js"></script>
+    <script>
+        (function() {
+            'use strict';
+
+            const loadingScreen = document.getElementById('loadingScreen');
+
+            setTimeout(() => {
+                loadingScreen.classList.add('hidden');
+                document.body.classList.add('loaded');
+            }, 2100);
+        })();
+    </script>
+</body>
+</html>

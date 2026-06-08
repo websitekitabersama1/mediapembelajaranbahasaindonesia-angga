@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Bahasa Indonesia - Kelas 5 SD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            background: linear-gradient(180deg, var(--bg), #0d0d0d);
+            padding: 120px 0 60px;
+            text-align: center;
+        }
+        .page-header .section-tag {
+            margin-bottom: 16px;
+        }
+        .search-bar {
+            max-width: 500px;
+            margin: 30px auto 0;
+            position: relative;
+        }
+        .search-bar input {
+            width: 100%;
+            padding: 16px 24px 16px 50px;
+            background: var(--card);
+            border: 1px solid var(--glass-border);
+            border-radius: 50px;
+            color: var(--text);
+            font-size: 15px;
+            font-family: inherit;
+            outline: none;
+            transition: var(--transition);
+        }
+        .search-bar input:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.15);
+        }
+        .search-bar input::placeholder {
+            color: var(--text-dim);
+        }
+        .search-bar .search-icon {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-dim);
+        }
+        .category-filter {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 24px;
+        }
+        .filter-btn {
+            padding: 10px 24px;
+            background: var(--card);
+            border: 1px solid var(--glass-border);
+            border-radius: 50px;
+            color: var(--text-muted);
+            font-size: 13px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: inherit;
+        }
+        .filter-btn:hover,
+        .filter-btn.active {
+            border-color: var(--gold);
+            color: var(--gold);
+            background: rgba(212, 175, 55, 0.1);
+        }
+        .materi-detail {
+            background: var(--card);
+            border-radius: 24px;
+            padding: 40px;
+            border: 1px solid var(--glass-border);
+            box-shadow: var(--shadow-card);
+        }
+        .materi-detail h2 {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+        .materi-detail .detail-subtitle {
+            color: var(--text-muted);
+            margin-bottom: 30px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 30px;
+            transition: var(--transition);
+        }
+        .back-link:hover {
+            gap: 12px;
+        }
+        .no-results {
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--text-muted);
+        }
+        .no-results svg {
+            width: 64px;
+            height: 64px;
+            color: var(--text-dim);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <div class="loader-percentage">0%</div>
+            <div class="loader-text">MEMUAT MATERI</div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">SD Kelas 5</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Beranda</a></li>
+                <li><a href="materi.html" class="nav-link active">Materi Bahasa Indonesia</a></li>
+                <li><a href="video-pembelajaran.html" class="nav-link">Video Pembelajaran</a></li>
+                <li><a href="video-refleksi.html" class="nav-link">Video Refleksi</a></li>
+                <li><a href="audio-pembelajaran.html" class="nav-link">Audio Pembelajaran</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container">
+            <span class="section-tag">MATERI LENGKAP</span>
+            <h1 class="section-title">Materi Bahasa Indonesia</h1>
+            <p class="section-desc" style="max-width: 600px; margin: 0 auto;">Klik card untuk melihat materi lengkap dengan pengertian, contoh, dan latihan soal.</p>
+            <div class="search-bar">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="text" id="searchMateri" placeholder="Cari materi...">
+            </div>
+            <div class="category-filter">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="teks">Teks</button>
+                <button class="filter-btn" data-filter="puisi">Puisi & Pantun</button>
+                <button class="filter-btn" data-filter="surat">Surat</button>
+                <button class="filter-btn" data-filter="lainnya">Lainnya</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="section materi-section" id="materi">
+        <div class="container">
+            <div id="materiList" class="materi-grid">
+                <div class="materi-card reveal" data-materi="teks-cerita" data-category="teks" onclick="window.location.href='cerpen.html'">
+                    <div class="materi-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    </div>
+                    <h3 class="materi-title">Teks Cerita Pendek</h3>
+                    <p class="materi-preview">Pelajari pengertian, ciri, dan contoh cerpen yang menarik.</p>
+                    <div class="materi-badge">7 Topik</div>
+                </div>
+                <div class="materi-card reveal" data-delay="100" data-materi="teks-narasi" data-category="teks" onclick="window.location.href='narasi.html'">
+                    <div class="materi-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                    </div>
+                    <h3 class="materi-title">Teks Narasi</h3>
+                    <p class="materi-preview">Pahami struktur, ciri, dan contoh teks narasi untuk kelas 5.</p>
+                    <div class="materi-badge">5 Topik</div>
+                </div>
+                <div class="materi-card reveal" data-delay="200" data-materi="teks-eksposisi" data-category="teks" onclick="window.location.href='eksposisi.html'">
+                    <div class="materi-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                    </div>
+                    <h3 class="materi-title">Teks Eksposisi</h3>
+                    <p class="materi-preview">Pelajari tujuan, struktur, dan cara menulis teks eksposisi.</p>
+                    <div class="materi-badge">6 Topik</div>
+                </div>
+                <div class="materi-card reveal" data-delay="300" data-materi="pidato" data-category="lainnya" onclick="window.location.href='pidato.html'">
+                    <div class="materi-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+                    </div>
+                    <h3 class="materi-title">Pidato</h3>
+                    <p class="materi-preview">Teknik pidato yang efektif dan contoh pidato untuk berbagai acara.</p>
+                    <div class="materi-badge">5 Topik</div>
+                </div>
+                <div class="materi-card reveal" data-delay="400" data-materi="pantun" data-category="puisi" onclick="window.location.href='pantun.html'">
+                    <div class="materi-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                    </div>
+                    <h3 class="materi-title">Pantun</h3>
+                    <p class="materi-preview">Mengenal jenis-jenis pantun dan ciri-cirinya yang unik.</p>
+                    <div class="materi-badge">5 Topik</div>
+                </div>
+                <div class="materi-card reveal" data-delay="500" data-materi="puisi" data-category="puisi" onclick="window.location.href='puisi.html'">
+                    <div class="materi-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    </div>
+                    <h3 class="materi-title">Puisi</h3>
+                    <p class="materi-preview">Jelajahi unsur, jenis, dan keindahan puisi dalam bahasa Indonesia.</p>
+                    <div class="materi-badge">5 Topik</div>
+                </div>
+                <div class="materi-card reveal" data-delay="600" data-materi="surat" data-category="surat" onclick="window.location.href='surat.html'">
+                    <div class="materi-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    </div>
+                    <h3 class="materi-title">Surat Resmi dan Tidak Resmi</h3>
+                    <p class="materi-preview">Pelajari struktur, perbedaan, dan contoh surat dalam bahasa Indonesia.</p>
+                    <div class="materi-badge">4 Topik</div>
+                </div>
+                <div class="materi-card reveal" data-delay="700" data-materi="ringkasan" data-category="lainnya" onclick="window.location.href='ringkasan.html'">
+                    <div class="materi-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <h3 class="materi-title">Ringkasan Bacaan</h3>
+                    <p class="materi-preview">Belajar membuat ringkasan bacaan yang tepat dan padat.</p>
+                    <div class="materi-badge">5 Topik</div>
+                </div>
+            </div>
+            <div id="materiDetail" class="materi-detail" style="display: none; margin-top: 40px;">
+                <a href="#" class="back-link" id="backToList">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                    Kembali ke Daftar Materi
+                </a>
+                <div id="detailContent"></div>
+            </div>
+            <div id="noResults" class="no-results" style="display: none;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                <h3>Materi tidak ditemukan</h3>
+                <p>Coba kata kunci lain atau filter kategori yang berbeda.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-simple">
+                <h3 class="footer-simple-title">Media Pembelajaran Bahasa Indonesia<br>Kelas 5 SD</h3>
+                <p class="footer-simple-wali">Wali Kelas: <span>Marcellinus Rangga N</span></p>
+                <p class="footer-simple-copy">&copy; 2026 All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <div class="modal-overlay" id="modalOverlay" style="display: none;">
+        <div class="modal" id="materiModal">
+            <button class="modal-close" id="modalClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <div class="modal-header" id="modalHeader">
+                <h2 class="modal-title" id="modalTitle">Materi</h2>
+                <p class="modal-subtitle" id="modalSubtitle">Kelas 5 SD - Bahasa Indonesia</p>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script-materi.js"></script>
+</body>
+</html>

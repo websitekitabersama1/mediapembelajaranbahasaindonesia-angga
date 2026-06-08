@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Video Cerita Pendek</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+overflow-x:hidden;
+}
+
+#loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#0a0a0a;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:99999;
+}
+
+.spinner{
+width:90px;
+height:90px;
+border:6px solid rgba(212,175,55,.2);
+border-top:6px solid #d4af37;
+border-radius:50%;
+animation:putar 1s linear infinite;
+}
+
+@keyframes putar{
+100%{
+transform:rotate(360deg);
+}
+}
+
+.loader-text{
+margin-top:20px;
+color:#d4af37;
+font-weight:700;
+letter-spacing:2px;
+}
+
+.hero{
+padding:90px 20px;
+text-align:center;
+background:linear-gradient(135deg,#111,#1b1b1b);
+border-bottom:2px solid #d4af37;
+}
+
+.hero h1{
+font-size:50px;
+color:#d4af37;
+margin-bottom:10px;
+}
+
+.hero p{
+color:#ccc;
+font-size:18px;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:50px 20px;
+}
+
+.video-card{
+background:#141414;
+padding:30px;
+border-radius:25px;
+border:1px solid rgba(212,175,55,.3);
+box-shadow:0 0 20px rgba(212,175,55,.1);
+}
+
+.video-card h2{
+color:#d4af37;
+margin-bottom:15px;
+}
+
+.video-card p{
+color:#ddd;
+line-height:1.8;
+margin-bottom:25px;
+}
+
+.video-wrapper{
+border-radius:20px;
+overflow:hidden;
+border:2px solid rgba(212,175,55,.3);
+}
+
+.video-container{
+    width:100%;
+    aspect-ratio:16/9;
+    overflow:hidden;
+    border-radius:20px;
+}
+
+.video-container iframe,
+.video-container video{
+    width:100%;
+    height:100%;
+    border:none;
+    object-fit:cover;
+    display:block;
+    background:black;
+}
+
+@media (max-width:768px){
+
+    .video-container{
+        aspect-ratio:16/9;
+    }
+
+}
+
+.info{
+margin-top:25px;
+padding:20px;
+background:#1d1d1d;
+border-left:5px solid #d4af37;
+border-radius:10px;
+}
+
+.info h3{
+color:#d4af37;
+margin-bottom:10px;
+}
+
+.info ul{
+padding-left:20px;
+line-height:2;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:12px 25px;
+background:#d4af37;
+color:black;
+font-weight:700;
+text-decoration:none;
+border-radius:12px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+footer{
+text-align:center;
+padding:25px;
+margin-top:50px;
+border-top:1px solid rgba(255,255,255,.1);
+color:#aaa;
+}
+
+</style>
+
+</head>
+<body>
+
+<div id="loader">
+<div class="spinner"></div>
+<div class="loader-text">
+MEMUAT VIDEO CERPEN...
+</div>
+</div>
+
+<section class="hero">
+<h1>Video Cerita Pendek</h1>
+<p>Bahasa Indonesia Kelas 5 SD</p>
+</section>
+
+<div class="container">
+
+<div class="video-card">
+
+<h2>Cerita Pendek (Cerpen)</h2>
+
+<p>
+Pelajari pengertian, unsur-unsur, struktur, dan contoh cerita pendek melalui video pembelajaran interaktif.
+</p>
+
+<div class="video-wrapper">
+<div class="video-container">
+<video controls preload="metadata">CERITA PENDEK.mp4
+<source src="CERITA PENDEK.mp4" type="video/mp4">
+</video>
+</div>
+</div>
+
+<div class="info">
+
+<h3>Materi yang Dipelajari</h3>
+
+<ul>
+<li>Pengertian Cerita Pendek</li>
+<li>Ciri-ciri Cerpen</li>
+<li>Unsur Intrinsik Cerpen</li>
+<li>Struktur Cerpen</li>
+<li>Contoh Cerpen</li>
+</ul>
+
+</div>
+
+<a href="video-pembelajaran.html" class="btn">
+← Kembali ke Video Pembelajaran
+</a>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Media Pembelajaran Bahasa Indonesia Kelas 5 SD<br>
+Wali Kelas: Marcellinus Rangga N
+</footer>
+
+<script>
+
+window.addEventListener("load",function(){
+
+setTimeout(function(){
+
+document.getElementById("loader").style.display="none";
+
+},1500);
+
+});
+
+</script>
+
+</body>
+</html>

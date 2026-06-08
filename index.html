@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Pembelajaran Bahasa Indonesia Kelas 5 SD - Beranda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <div class="loader-percentage">0%</div>
+            <div class="loader-text">MEMUAT PELAJARAN</div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">SD Kelas 5</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Beranda</a></li>
+                <li><a href="materi.html" class="nav-link">Materi Bahasa Indonesia</a></li>
+                <li><a href="video-pembelajaran.html" class="nav-link">Video Pembelajaran</a></li>
+                <li><a href="video-refleksi.html" class="nav-link">Video Refleksi</a></li>
+                <li><a href="audio-pembelajaran.html" class="nav-link">Audio Pembelajaran</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero" id="beranda">
+        <div class="hero-bg">
+            <div class="hero-circle circle-1"></div>
+            <div class="hero-circle circle-2"></div>
+            <div class="hero-circle circle-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                KELAS 5 SEKOLAH DASAR
+            </div>
+            <h1 class="hero-title">
+                <span class="line1">MEDIA PEMBELAJARAN</span>
+                <span class="line2">BAHASA INDONESIA</span>
+                <span class="line3">KELAS 5 SD</span>
+            </h1>
+            <p class="hero-tagline">Belajar Lebih Cerdas,<br>Kreatif, dan Menyenangkan</p>
+            <p class="hero-subtitle">Platform pembelajaran Bahasa Indonesia yang dirancang khusus untuk siswa kelas 5 SD dengan materi lengkap, interaktif, dan mudah dipahami.</p>
+            <div class="hero-buttons">
+                <a href="materi.html" class="btn btn-primary">
+                    <span>Mulai Belajar</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="video-pembelajaran.html" class="btn btn-secondary">
+                    <span>Lihat Materi</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                </a>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section preview-section" id="preview">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">PRATINJAU</span>
+                <h2 class="section-title">Apa yang Akan Anda Pelajari?</h2>
+                <p class="section-desc">Platform pembelajaran lengkap dengan materi terstruktur dan video pembelajaran berkualitas.</p>
+            </div>
+
+            <div class="preview-grid">
+                <div class="preview-card reveal" data-delay="0">
+                    <div class="preview-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    </div>
+                    <h3>8 Materi Lengkap</h3>
+                    <p>Teks cerita, narasi, eksposisi, pidato, pantun, puisi, surat, dan ringkasan bacaan.</p>
+                    <a href="materi.html" class="preview-link">Lihat Semua Materi <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+
+                <div class="preview-card reveal" data-delay="100">
+                    <div class="preview-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    </div>
+                    <h3>8 Video Pembelajaran</h3>
+                    <p>Video pembelajaran menarik yang mudah dipahami dengan durasi yang pas.</p>
+                    <a href="video-pembelajaran.html" class="preview-link">Tonton Sekarang <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg></a>
+                </div>
+
+                <div class="preview-card reveal" data-delay="200">
+                    <div class="preview-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <h3>Refleksi Pembelajaran</h3>
+                    <p>Rekam dan evaluasi perkembangan pembelajaran harian Anda.</p>
+                    <a href="video-refleksi.html" class="preview-link">Mulai Refleksi <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+
+                <div class="preview-card reveal" data-delay="300">
+                    <div class="preview-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section reveal">
+                <div class="cta-card">
+                    <h2>Siap Memulai Pembelajaran?</h2>
+                    <p>Akses semua materi dan video pembelajaran secara gratis. Tingkatkan kemampuan bahasa Indonesia Anda sekarang!</p>
+                    <div class="cta-buttons">
+                        <a href="materi.html" class="btn btn-primary">Mulai Belajar Sekarang</a>
+                        <a href="video-pembelajaran.html" class="btn btn-secondary">Lihat Video</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-simple">
+                <h3 class="footer-simple-title">Media Pembelajaran Bahasa Indonesia<br>Kelas 5 SD</h3>
+                <p class="footer-simple-wali">Wali Kelas: <span>Marcellinus Rangga N</span></p>
+                <p class="footer-simple-copy">&copy; 2026 All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

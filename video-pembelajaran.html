@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Pembelajaran - Bahasa Indonesia Kelas 5 SD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <div class="loader-percentage">0%</div>
+            <div class="loader-text">MEMUAT VIDEO PEMBELAJARAN...</div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">SD Kelas 5</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Beranda</a></li>
+                <li><a href="materi.html" class="nav-link">Materi Bahasa Indonesia</a></li>
+                <li><a href="video-pembelajaran.html" class="nav-link active">Video Pembelajaran</a></li>
+                <li><a href="video-refleksi.html" class="nav-link">Video Refleksi</a></li>
+                <li><a href="audio-pembelajaran.html" class="nav-link">Audio Pembelajaran</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="page-header" style="background: linear-gradient(180deg, var(--bg) 0%, #0d0d0d 100%); padding: 140px 0 70px; text-align: center; position: relative; overflow: hidden;">
+        <div style="position: absolute; inset: 0; background: radial-gradient(circle at 50% 30%, rgba(212,175,55,0.06) 0%, transparent 60%);"></div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <span class="section-tag" style="margin-bottom: 16px;">PEMBELAJARAN VISUAL</span>
+            <h1 class="section-title" style="font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; margin-bottom: 8px;">Video Pembelajaran</h1>
+            <h2 class="section-subtitle" style="font-size: 1rem; font-weight: 400; color: var(--text-muted); max-width: 500px; margin: 8px auto 0;">Bahasa Indonesia Kelas 5 SD</h2>
+            <p style="color: var(--text-dim); font-size: 13px; margin-top: 24px;">Belajar lebih mudah dan menyenangkan dengan video</p>
+        </div>
+    </div>
+
+    <section class="section video-section" id="video">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">KURSUS VIDEO</span>
+                <h2 class="section-title">8 Video Pembelajaran</h2>
+                <p class="section-desc">Pilih materi yang ingin kamu pelajari dan tonton videonya.</p>
+            </div>
+            <div class="video-grid">
+                <div class="video-card reveal" data-delay="0">
+                    <a href="video-cerpen.html" style="text-decoration: none; color: inherit; display: block; height: 100%;">
+                        <div class="video-thumb">
+                            <div class="play-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">Cerita Pendek (Cerpen)</h3>
+                            <p class="video-desc">Belajar memahami pengertian, unsur, dan contoh cerita pendek.</p>
+                            <span class="video-badge available">Tersedia</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="video-card reveal" data-delay="100">
+                    <a href="video-narasi.html" style="text-decoration: none; color: inherit; display: block; height: 100%;">
+                        <div class="video-thumb thumb-2">
+                            <div class="play-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">Teks Narasi</h3>
+                            <p class="video-desc">Mempelajari pengertian, struktur, dan contoh teks narasi.</p>
+                            <span class="video-badge available">Tersedia</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="video-card reveal" data-delay="200">
+                    <a href="video-eksposisi.html" style="text-decoration: none; color: inherit; display: block; height: 100%;">
+                        <div class="video-thumb thumb-3">
+                            <div class="play-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">Teks Eksposisi</h3>
+                            <p class="video-desc">Mengenal teks eksposisi dan cara menyampaikan informasi berdasarkan fakta.</p>
+                            <span class="video-badge available">Tersedia</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="video-card reveal" data-delay="300">
+                    <a href="video-pidato.html" style="text-decoration: none; color: inherit; display: block; height: 100%;">
+                        <div class="video-thumb thumb-4">
+                            <div class="play-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">Pidato</h3>
+                            <p class="video-desc">Belajar menyusun dan menyampaikan pidato yang baik dan benar.</p>
+                            <span class="video-badge available">Tersedia</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="video-card reveal" data-delay="400">
+                    <a href="video-pantun.html" style="text-decoration: none; color: inherit; display: block; height: 100%;">
+                        <div class="video-thumb thumb-5">
+                            <div class="play-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">Pantun</h3>
+                            <p class="video-desc">Memahami ciri-ciri, struktur, dan contoh pantun.</p>
+                            <span class="video-badge available">Tersedia</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="video-card reveal" data-delay="500">
+                    <a href="video-puisi.html" style="text-decoration: none; color: inherit; display: block; height: 100%;">
+                        <div class="video-thumb" style="background: linear-gradient(135deg, #4b1a2d, #3b1f4b, #4a1a3a);">
+                            <div class="play-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">Puisi</h3>
+                            <p class="video-desc">Belajar membuat dan memahami puisi dengan bahasa yang indah.</p>
+                            <span class="video-badge available">Tersedia</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="video-card reveal" data-delay="600">
+                    <a href="video-surat.html" style="text-decoration: none; color: inherit; display: block; height: 100%;">
+                        <div class="video-thumb" style="background: linear-gradient(135deg, #4b1a1a, #4b2d1b, #3b1b1b);">
+                            <div class="play-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">Surat Resmi dan Tidak Resmi</h3>
+                            <p class="video-desc">Mengenal perbedaan serta cara membuat surat resmi dan tidak resmi.</p>
+                            <span class="video-badge available">Tersedia</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="video-card reveal" data-delay="700">
+                    <a href="video-ringkasan.html" style="text-decoration: none; color: inherit; display: block; height: 100%;">
+                        <div class="video-thumb" style="background: linear-gradient(135deg, #1b3a4b, #1a365d, #1e3a5f);">
+                            <div class="play-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">Ringkasan Bacaan</h3>
+                            <p class="video-desc">Belajar menemukan ide pokok dan membuat ringkasan bacaan dengan benar.</p>
+                            <span class="video-badge available">Tersedia</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div style="margin-top: 40px; text-align: center;">
+                <a href="index.html" class="btn btn-secondary" style="display: inline-flex;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                    Kembali ke Beranda
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-simple">
+                <h3 class="footer-simple-title">Media Pembelajaran Bahasa Indonesia<br>Kelas 5 SD</h3>
+                <p class="footer-simple-wali">Wali Kelas: <span>Marcellinus Rangga N</span></p>
+                <p class="footer-simple-copy">&copy; 2026 All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="script-video.js"></script>
+</body>
+</html>
